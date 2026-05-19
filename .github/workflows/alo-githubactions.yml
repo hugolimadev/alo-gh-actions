@@ -1,0 +1,13 @@
+name: exemplo de um fluxo de trabalho
+
+on:
+  workflow_dispatch:
+
+jobs:
+  acao_incial_job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: imprime Ola
+        run: echo "ola"
+      - name: imprime tchau
+        run: echo "tchau"
